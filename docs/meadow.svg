@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 228" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" x2=".18" y1="1" y2="0">
+      <stop stop-color="#fff0c8"/><stop offset=".55" stop-color="#f7edcd"/><stop offset="1" stop-color="#c8e3da"/>
+    </linearGradient>
+    <linearGradient id="haze">
+      <stop stop-color="#edf2e2"/><stop offset=".36" stop-color="#edf2e2"/><stop offset=".435" stop-color="#edf2e2" stop-opacity=".83"/>
+      <stop offset=".64" stop-color="#edf2e2" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="green" x1=".3" y1="0" x2=".7" y2="1">
+      <stop stop-color="#b8cc76"/><stop offset="1" stop-color="#5c965f"/>
+    </linearGradient>
+    <linearGradient id="near" x1="0" y1="0" x2=".7" y2="1">
+      <stop stop-color="#509067"/><stop offset="1" stop-color="#245f4d"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <g id="fir">
+      <path d="M0 0-2-11l-9 1 6-9-4 1 6-10-3 1 6-14 6 14-3-1 6 10-4-1 6 9-9-1L2 0Z" fill="currentColor"/>
+    </g>
+    <g id="woods">
+      <use href="#fir" transform="translate(0 1) scale(.6)"/>
+      <use href="#fir" transform="translate(10 5) scale(.85)"/>
+      <use href="#fir" transform="translate(19 3) scale(.68)"/>
+      <use href="#fir" transform="translate(27 6) scale(.73)"/>
+      <use href="#fir" transform="translate(38 2)"/>
+      <use href="#fir" transform="translate(49 3) scale(.64)"/>
+    </g>
+    <g id="poplar">
+      <path d="M0 0v-28" stroke="#523f27" stroke-width="3"/>
+      <path d="M-1-7C-16-9-8-60-2-74-1-77 1-77 3-72 11-49 13-8-1-7" fill="currentColor"/>
+      <path d="M-1-73C-3-49-8-27 0-8-14-7-10-51-1-73Z" fill="#efec91" opacity=".24"/>
+    </g>
+    <g id="bush" fill="currentColor">
+      <path d="M0 0C0-7 4-11 11-10c2-10 13-13 19-6 4-2 10 0 11 5 7-1 12 5 12 11Z"/>
+    </g>
+    <g id="flowers" fill="#ffe7a9">
+      <path d="M4 6 3 1m12 10 3-5m7 5-2-8m-12 3L9 2M40 8l-1-6" stroke="#a6c073" stroke-width="1.2"/>
+      <circle cx="3" cy="1" r="1.6"/><circle cx="17" cy="6" r="1.4"/><circle cx="39" cy="2" r="1.4"/>
+      <circle cx="23" cy="3" r="2" fill="#f3b554"/><circle cx="9" cy="2" r="1" fill="#faf9e8"/>
+    </g>
+  </defs>
+
+  <path fill="url(#sky)" d="M0 0h1000v228H0z"/>
+  <circle cx="727" cy="66" r="40" fill="#f6c467"/>
+  <g fill="#fff9e6" opacity=".86">
+    <path d="M790 55q9-6 26-5 7-12 23-10c2-22 43-26 52-3 7-2 21 0 24 10q13-1 26 6Z"/>
+    <path d="M413 75q14-7 25-6 5-10 22-10c10-23 43-23 53 0q17-4 24 7 21 0 32 7Z"/>
+    <path d="M635 89q49-8 94-2l49 2Z"/>
+  </g>
+  <g stroke="#456a5b" stroke-width="2" stroke-linecap="round">
+    <path d="M594 55q6-1 9 4 1-5 8-7M621 41q4 0 7 4 2-4 7-5M638 60q4-1 6 2 0-4 4-5"/>
+  </g>
+
+  <!-- Successive ridges give the valley depth. -->
+  <path fill="#accbbc" d="m321 139 129-42 61 12 72-28 84 30 52-15 45 9 87-33 19 1 51-16 79 31v140H321Z"/>
+  <path fill="#8db6a2" d="M355 122Q444 81 513 105l118 38q68-34 134-42l78-7q42-17 87-16l70-17v167H355Z"/>
+  <path fill="#70a08b" d="M371 129c52-18 89-31 149-13s102 23 158 42q182-75 322-51v121H371Z"/>
+  <path fill="#5e9175" d="M465 151Q575 107 652 140q27 10 83 14 132-52 265-72v146H465Z"/>
+  <g color="#54886d">
+    <use href="#woods" transform="translate(477 146) scale(.65)"/>
+    <use href="#woods" transform="translate(509 142) scale(.5)"/>
+    <use href="#woods" transform="translate(528 144) scale(.65)"/>
+    <use href="#woods" transform="translate(556 144) scale(.42)"/>
+    <use href="#woods" transform="translate(576 150) scale(.55)"/>
+    <use href="#woods" transform="translate(602 150) scale(.42)"/>
+    <use href="#woods" transform="translate(622 154) scale(.42)"/>
+    <use href="#woods" transform="translate(643 154) scale(.35)"/>
+  </g>
+  <path d="M358 162q129-51 258-18l96 18-56 66H358Z" fill="#91b977"/>
+  <path d="M314 196Q462 132 593 162l138 38v28H314Z" fill="#719f64"/>
+  <path d="M445 195Q576 181 705 143q117-34 209-11l86 14v82H445Z" fill="#cad57d"/>
+  <path d="M472 197q135-17 204-32t128-13q-110 3-202 51Z" fill="#aac06a"/>
+  <path d="M500 211q169-7 312-65 70-29 188-30v112H500Z" fill="url(#green)"/>
+
+  <g color="#417c59">
+    <use href="#bush" transform="translate(708 144) scale(.77)"/>
+    <use href="#bush" transform="translate(739 141) scale(.63)"/>
+    <use href="#bush" transform="translate(841 136) scale(1.3)"/>
+    <use href="#bush" transform="translate(886 145) scale(1.8)"/>
+  </g>
+  <use href="#poplar" transform="translate(752 144) scale(.65)" color="#326a51"/>
+  <use href="#poplar" transform="translate(767 141) scale(.91)" color="#285f49"/>
+  <use href="#poplar" transform="translate(878 138) scale(1.1)" color="#285f49"/>
+  <use href="#poplar" transform="translate(898 137) scale(.78)" color="#397455"/>
+  <use href="#poplar" transform="translate(913 142) scale(.91)" color="#215742"/>
+
+  <!-- Cottage, its roof and sunlit front. -->
+  <path fill="#ebc698" d="M810 111h43v29h-43z"/>
+  <path fill="#fff5d4" d="m780 113 17-20 18 20v28h-35z"/>
+  <path fill="#d19a6a" d="M835 88h7v15h-7z"/>
+  <path fill="#845544" d="M834 86h9v4h-9z"/>
+  <path fill="#b45a38" d="m795 91 45 1 18 23h-43Z"/>
+  <path stroke="#82442e" stroke-width="3" stroke-linejoin="round" d="m776 116 20-24 20 23h42"/>
+  <path fill="#5a533a" d="M792 141v-13a5 5 0 0 1 10 0v13zm33-19h6v9h-6zm14 0h6v9h-6z"/>
+  <circle cx="797" cy="111" r="3.3" fill="#9c6c50"/>
+  <path d="M726 146q69-7 147-8l-33 7-76 3Z" fill="#57814b" opacity=".65"/>
+  <use href="#bush" transform="translate(759 144) scale(.58)" color="#598e52"/>
+  <use href="#bush" transform="translate(840 145) scale(.76)" color="#376446"/>
+  <path d="M797 140c-14 13-78 8-76 24 3 17 61 18 84 64h-69c-12-28-45-32-37-56s82-23 98-32Z" fill="#f3de9c"/>
+  <path d="M798 140c-10 14-78 9-76 24 2 13 78 19 96 64h-41c-13-38-77-46-67-64 7-14 73-13 88-24Z" fill="#fff2c7" opacity=".7"/>
+
+  <path d="M286 225q152-65 283-47 82 12 177 50H286Z" fill="#669a61"/>
+  <path d="M490 228q173-13 358-60 99-26 152-23v83Z" fill="url(#near)"/>
+  <path d="M798 228q104-48 202-59v59Z" fill="#1e5944"/>
+  <g color="#215e4b">
+    <use href="#woods" transform="translate(944 142) scale(1.5)"/>
+    <use href="#fir" transform="translate(971 148) scale(2.45)"/>
+    <use href="#fir" transform="translate(1001 153) scale(3.16)"/>
+  </g>
+  <g color="#174c3a">
+    <use href="#bush" transform="translate(909 204) scale(1.85)"/>
+    <use href="#bush" transform="translate(858 223) scale(1.6)"/>
+    <use href="#bush" transform="translate(778 246) scale(2)"/>
+    <use href="#bush" transform="translate(958 227) scale(2.3)"/>
+  </g>
+  <use href="#flowers" transform="translate(529 189) scale(.86)"/>
+  <use href="#flowers" transform="translate(581 201) scale(1.16)"/>
+  <use href="#flowers" transform="translate(621 207) scale(.8)"/>
+  <use href="#flowers" transform="translate(812 194) scale(.72)"/>
+  <use href="#flowers" transform="translate(844 202) scale(1.2)"/>
+  <use href="#flowers" transform="translate(753 219) scale(1.6)"/>
+  <use href="#flowers" transform="translate(887 213) scale(1.25)"/>
+  <use href="#flowers" transform="translate(939 197) scale(1.84)"/>
+  <path fill="url(#haze)" d="M0 0h1000v228H0z"/>
+  <path filter="url(#grain)" opacity=".12" d="M0 0h1000v228H0z"/>
+</svg>

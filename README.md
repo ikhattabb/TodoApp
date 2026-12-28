@@ -2,9 +2,14 @@
 
 A simple todo app I built to practice connecting a React frontend with an ASP.NET Core backend using REST APIs.
 
-You can add, edit, delete, and mark tasks as completed. You can also search for tasks and filter them by their status.
+## Features
 
-The app supports English and Arabic, with both light and dark modes.
+- Add, edit, and delete tasks
+- Mark tasks as completed
+- Search and filter tasks
+- Track your progress
+- Light and dark modes
+- English and Arabic support
 
 ## Technologies Used
 
@@ -22,14 +27,10 @@ The app supports English and Arabic, with both light and dark modes.
 
 ## Data Storage
 
-Tasks are saved locally in a JSON file.
+The backend stores tasks in a local JSON file.
 
-## How to Run
+## Live Demo
 
-Make sure you have the .NET 10 SDK installed.
+You can try the app using the link in the About section.
 
-Run the following command from the project folder:
-
-    dotnet run --project TodoApi
-
-Then open http://localhost:5000 in your browser.
+The demo runs on GitHub Pages and saves tasks in your browser.
