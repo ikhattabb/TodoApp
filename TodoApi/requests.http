@@ -1,0 +1,19 @@
+@url = http://localhost:5000/api/todos
+
+### Create a task
+POST {{url}}
+Content-Type: application/json
+
+{ "title": "Learn ASP.NET Core" }
+
+### List tasks
+GET {{url}}
+
+### Update task 1
+PUT {{url}}/1
+Content-Type: application/json
+
+{ "title": "Learn ASP.NET Core", "isDone": true }
+
+### Delete task 1
+DELETE {{url}}/1

@@ -1,0 +1,7 @@
+Client/node_modules/
+Client/dist/
+*.local
+*.log
+.DS_Store
+.vs/
+.idea/
